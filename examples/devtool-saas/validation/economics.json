@@ -1,0 +1,10 @@
+{
+  "price_monthly": 49,
+  "gross_margin": 0.85,
+  "monthly_churn": 0.03,
+  "cac": 300,
+  "new_customers_per_month": [5, 8, 10, 12, 14, 16, 18, 20, 20, 20, 20, 20],
+  "fixed_costs_monthly": 6000,
+  "starting_cash": 60000,
+  "payback_limit_months": 12
+}

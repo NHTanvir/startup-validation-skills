@@ -1,0 +1,40 @@
+{
+  "assumptions": [
+    {
+      "id": "flaky-pain",
+      "statement": "Engineering leads at 10-50 engineer teams lose 2+ hours a week to flaky test re-runs",
+      "critical": true,
+      "level": "real",
+      "threshold": "At least 6 of 10 interviewees give a recent example unprompted",
+      "result": "passed",
+      "sources": ["interviews/synthesis.md"]
+    },
+    {
+      "id": "reach-leads",
+      "statement": "We can book 10 interviews with engineering leads within two weeks through communities",
+      "critical": true,
+      "level": "real",
+      "threshold": "10 interviews booked in 14 days",
+      "result": "passed",
+      "sources": ["interviews/synthesis.md"]
+    },
+    {
+      "id": "pay-49",
+      "statement": "Teams will pay 49 a month for automatic quarantine",
+      "critical": true,
+      "level": "public",
+      "threshold": "3 pre-orders at 49 a month from a 300-visitor smoke test",
+      "result": "untested",
+      "sources": ["https://example.com/competitor-pricing"]
+    },
+    {
+      "id": "slack-alerts",
+      "statement": "Leads want flaky-test alerts in Slack",
+      "critical": false,
+      "level": "assumed",
+      "threshold": "",
+      "result": "untested",
+      "sources": []
+    }
+  ]
+}

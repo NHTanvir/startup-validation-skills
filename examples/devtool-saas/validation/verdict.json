@@ -1,0 +1,107 @@
+{
+  "verdict": "Not yet",
+  "reasons": [
+    "critical assumption 'pay-49' has only public evidence; it needs real evidence"
+  ],
+  "economics": {
+    "arpa_monthly": 49.0,
+    "gross_profit_per_customer_monthly": 41.65,
+    "average_lifetime_months": 33.33,
+    "ltv": 1388.33,
+    "cac": 300.0,
+    "ltv_to_cac": 4.63,
+    "payback_months": 7.2,
+    "payback_limit_months": 12.0,
+    "payback_within_limit": true,
+    "ending_mrr": 7877.09,
+    "ending_customers": 160.76,
+    "ending_cash": -29323.73,
+    "cash_out_month": 8,
+    "months": [
+      {
+        "month": 1,
+        "new": 5.0,
+        "customers": 5.0,
+        "mrr": 245.0,
+        "cash": 52708.25
+      },
+      {
+        "month": 2,
+        "new": 8.0,
+        "customers": 12.85,
+        "mrr": 629.65,
+        "cash": 44843.45
+      },
+      {
+        "month": 3,
+        "new": 10.0,
+        "customers": 22.46,
+        "mrr": 1100.76,
+        "cash": 36779.1
+      },
+      {
+        "month": 4,
+        "new": 12.0,
+        "customers": 33.79,
+        "mrr": 1655.74,
+        "cash": 28586.48
+      },
+      {
+        "month": 5,
+        "new": 14.0,
+        "customers": 46.78,
+        "mrr": 2292.07,
+        "cash": 20334.73
+      },
+      {
+        "month": 6,
+        "new": 16.0,
+        "customers": 61.37,
+        "mrr": 3007.3,
+        "cash": 12090.94
+      },
+      {
+        "month": 7,
+        "new": 18.0,
+        "customers": 77.53,
+        "mrr": 3799.08,
+        "cash": 3920.16
+      },
+      {
+        "month": 8,
+        "new": 20.0,
+        "customers": 95.21,
+        "mrr": 4665.11,
+        "cash": -4114.49
+      },
+      {
+        "month": 9,
+        "new": 20.0,
+        "customers": 112.35,
+        "mrr": 5505.16,
+        "cash": -11435.11
+      },
+      {
+        "month": 10,
+        "new": 20.0,
+        "customers": 128.98,
+        "mrr": 6320.0,
+        "cash": -18063.11
+      },
+      {
+        "month": 11,
+        "new": 20.0,
+        "customers": 145.11,
+        "mrr": 7110.4,
+        "cash": -24019.26
+      },
+      {
+        "month": 12,
+        "new": 20.0,
+        "customers": 160.76,
+        "mrr": 7877.09,
+        "cash": -29323.73
+      }
+    ]
+  }
+}

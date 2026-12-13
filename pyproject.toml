@@ -33,3 +33,4 @@ strict = true
 python_version = "3.11"
 mypy_path = ["$MYPY_CONFIG_FILE_DIR", "$MYPY_CONFIG_FILE_DIR/scripts", "$MYPY_CONFIG_FILE_DIR/skills/saas-economics", "$MYPY_CONFIG_FILE_DIR/skills/pricing-test", "$MYPY_CONFIG_FILE_DIR/skills/synthetic-panel", "$MYPY_CONFIG_FILE_DIR/skills/go-no-go"]
 explicit_package_bases = true
+files = ["shared", "scripts", "skills", "tests"]

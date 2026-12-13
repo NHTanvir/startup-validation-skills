@@ -1,0 +1,13 @@
+{
+  "assumptions": [
+    {
+      "id": "problem-exists",
+      "statement": "Backend leads at 10-50 person startups lose 2+ hours a week to <problem>",
+      "critical": true,
+      "level": "assumed",
+      "threshold": "At least 6 of 10 interviewees describe a recent example unprompted",
+      "result": "untested",
+      "sources": []
+    }
+  ]
+}

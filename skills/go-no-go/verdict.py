@@ -68,7 +68,7 @@ def decide(ledger: Any, economics: Any, decimal: str | None = None) -> dict[str,
 
 def to_markdown(outcome: dict[str, Any]) -> str:
     """Render the verdict as Markdown."""
-    lines = ["# Go / no-go verdict", "", f"**Verdict: {outcome['verdict']}**", "", "## Why", ""]
+    lines = ["# Go / no-go verdict", "", f"## Verdict: {outcome['verdict']}", "", "## Why", ""]
     lines += [f"- {reason}" for reason in outcome["reasons"]]
     econ = outcome["economics"]
     if econ:

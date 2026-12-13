@@ -1,0 +1,13 @@
+{
+  "name": "startup-validation-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Markdown linting for the startup-validation-skills pack.",
+  "license": "MIT",
+  "scripts": {
+    "lint:md": "markdownlint-cli2"
+  },
+  "devDependencies": {
+    "markdownlint-cli2": "0.24.2"
+  }
+}

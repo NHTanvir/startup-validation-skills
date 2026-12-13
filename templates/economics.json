@@ -1,0 +1,10 @@
+{
+  "price_monthly": null,
+  "gross_margin": null,
+  "monthly_churn": null,
+  "cac": null,
+  "new_customers_per_month": [],
+  "fixed_costs_monthly": null,
+  "starting_cash": null,
+  "payback_limit_months": null
+}
